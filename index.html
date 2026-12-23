@@ -54,7 +54,7 @@
       color: var(--text);
       line-height: 1.6;
     }
-    header {
+    .topbar {
       background: var(--card);
       border-bottom: 1px solid var(--border);
       position: sticky;
@@ -78,14 +78,14 @@
       text-decoration: none;
     }
     .logo span { color: var(--accent); }
-    nav a {
+    .nav-links a {
       margin-left: 1.5rem;
       text-decoration: none;
       color: var(--text);
       font-weight: 500;
       font-size: 0.95rem;
     }
-    nav a:hover { color: var(--accent); }
+    .nav-links a:hover { color: var(--accent); }
     .hero {
       background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
       color: #ffffff;
@@ -117,7 +117,6 @@
       border-radius: 8px;
       text-decoration: none;
       font-weight: 600;
-      transition: background 0.2s;
     }
     .btn:hover { background: var(--accent-hover); }
     .btn-outline {
@@ -125,7 +124,7 @@
       border: 1px solid rgba(255, 255, 255, 0.3);
     }
     .btn-outline:hover { background: rgba(255, 255, 255, 0.2); }
-    section { max-width: 1100px; margin: 0 auto; padding: 4rem 1.5rem; }
+    .page-section { max-width: 1100px; margin: 0 auto; padding: 4rem 1.5rem; }
     h2 { font-size: 1.85rem; color: var(--primary); margin-bottom: 0.75rem; }
     .section-subtitle { color: var(--muted); margin-bottom: 2.5rem; max-width: 720px; }
     .grid {
@@ -219,7 +218,7 @@
       position: relative;
     }
     .feature-list li::before {
-      content: "✓";
+      content: "\2713";
       position: absolute;
       left: 0;
       color: var(--success);
@@ -235,7 +234,6 @@
       font-size: 0.95rem;
       background: #eff6ff;
       color: var(--accent);
-      transition: all 0.2s;
     }
     .plan-btn:hover {
       background: var(--accent);
@@ -311,30 +309,30 @@
     }
     .policy-box h3 { color: var(--primary); margin: 1.25rem 0 0.4rem; font-size: 1.05rem; }
     .policy-box h3:first-child { margin-top: 0; }
-    footer {
+    .bottom-footer {
       background: var(--primary);
       color: #94a3b8;
       padding: 2.5rem 1.5rem;
       text-align: center;
       font-size: 0.9rem;
     }
-    footer strong { color: #ffffff; }
+    .bottom-footer strong { color: #ffffff; }
   </style>
 </head>
 <body>
 
-  <header>
+  <div class="topbar">
     <div class="nav-container">
       <a href="#" class="logo">Elvin<span>Run</span></a>
-      <nav>
+      <div class="nav-links">
         <a href="#about">About</a>
         <a href="#services">Services</a>
         <a href="#pricing">Packages</a>
         <a href="#contact">Contact</a>
         <a href="#privacy">Privacy Policy</a>
-      </nav>
+      </div>
     </div>
-  </header>
+  </div>
 
   <div class="hero">
     <div class="hero-inner">
