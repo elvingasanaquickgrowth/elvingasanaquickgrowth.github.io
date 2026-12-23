@@ -3,16 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ElvinRun | Digital Marketing & AI Solutions</title>
-  <meta name="description" content="ElvinRun (ElvinGasana Quick Growth) is a Kigali-based digital marketing and AI automation agency offering Meta Ads, Google Ads, and automated customer inquiry management." />
+  <title>ElvinRun | Digital Marketing & AI Automation Agency</title>
+  <meta name="description" content="ElvinRun (ElvinGasana Quick Growth) is a Kigali-based digital marketing and AI automation agency offering Meta Ads, Google Ads, AI Lead Generation, and automated customer inquiry management." />
   <style>
     :root {
       --primary: #0f172a;
+      --primary-light: #1e293b;
       --accent: #2563eb;
       --accent-hover: #1d4ed8;
-      --green: #16a34a;
-      --green-bg: #f0fdf4;
-      --green-border: #bbf7d0;
+      --accent-soft: #eff6ff;
+      --whatsapp: #16a34a;
+      --whatsapp-hover: #15803d;
       --bg: #f8fafc;
       --card: #ffffff;
       --text: #1e293b;
@@ -25,17 +26,20 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background-color: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.65;
     }
+
+    /* Navigation */
     header {
-      background: var(--card);
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--border);
       position: sticky;
       top: 0;
       z-index: 100;
     }
     .nav-container {
-      max-width: 1100px;
+      max-width: 1120px;
       margin: 0 auto;
       padding: 1rem 1.5rem;
       display: flex;
@@ -45,262 +49,325 @@
       gap: 1rem;
     }
     .logo {
-      font-size: 1.35rem;
+      font-size: 1.4rem;
       font-weight: 800;
       color: var(--primary);
       text-decoration: none;
+      letter-spacing: -0.02em;
     }
     .logo span { color: var(--accent); }
+    nav {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
     nav a {
-      margin-left: 1.5rem;
       text-decoration: none;
       color: var(--text);
       font-weight: 500;
       font-size: 0.95rem;
+      transition: color 0.2s;
     }
     nav a:hover { color: var(--accent); }
+    .nav-cta {
+      background: var(--primary);
+      color: #ffffff !important;
+      padding: 0.55rem 1.15rem;
+      border-radius: 8px;
+      font-weight: 600 !important;
+      font-size: 0.9rem !important;
+    }
+    .nav-cta:hover { background: var(--accent); }
+
+    /* Hero */
     .hero {
-      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      background: radial-gradient(circle at top right, #1e3a8a 0%, #0f172a 65%);
       color: #ffffff;
-      padding: 4.5rem 1.5rem;
+      padding: 5.5rem 1.5rem 5rem;
       text-align: center;
     }
-    .hero-inner { max-width: 800px; margin: 0 auto; }
+    .hero-inner { max-width: 820px; margin: 0 auto; }
     .badge {
       display: inline-block;
-      background: rgba(255, 255, 255, 0.15);
-      padding: 0.35rem 0.9rem;
+      background: rgba(37, 99, 235, 0.25);
+      border: 1px solid rgba(96, 165, 250, 0.4);
+      color: #93c5fd;
+      padding: 0.4rem 1rem;
       border-radius: 999px;
       font-size: 0.85rem;
-      margin-bottom: 1rem;
-      letter-spacing: 0.04em;
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+      letter-spacing: 0.03em;
     }
-    .hero h1 { font-size: 2.4rem; line-height: 1.2; margin-bottom: 1rem; }
-    .hero p { font-size: 1.1rem; color: #cbd5e1; margin-bottom: 2rem; }
+    .hero h1 {
+      font-size: 2.75rem;
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 1.25rem;
+      letter-spacing: -0.02em;
+    }
+    .hero p {
+      font-size: 1.15rem;
+      color: #cbd5e1;
+      margin-bottom: 2.25rem;
+      max-width: 680px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .hero-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
     .btn {
       display: inline-block;
       background: var(--accent);
       color: #ffffff;
-      padding: 0.85rem 1.75rem;
+      padding: 0.9rem 1.85rem;
       border-radius: 8px;
       text-decoration: none;
       font-weight: 600;
-      transition: background 0.2s;
+      font-size: 1rem;
+      transition: all 0.2s;
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
     }
-    .btn:hover { background: var(--accent-hover); }
-    section { max-width: 1100px; margin: 0 auto; padding: 4rem 1.5rem; }
-    h2 { font-size: 1.85rem; color: var(--primary); margin-bottom: 0.75rem; }
-    .section-subtitle { color: var(--muted); margin-bottom: 2.5rem; max-width: 720px; }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 1.5rem;
+    .btn:hover { background: var(--accent-hover); transform: translateY(-1px); }
+    .btn-outline {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 0.9rem 1.85rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: all 0.2s;
     }
-    .pricing-grid {
+    .btn-outline:hover { background: rgba(255, 255, 255, 0.16); }
+
+    /* Sections */
+    section { max-width: 1120px; margin: 0 auto; padding: 4.5rem 1.5rem; }
+    .section-header { text-align: center; max-width: 700px; margin: 0 auto 3rem; }
+    .section-tag {
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      display: block;
+      margin-bottom: 0.4rem;
+    }
+    h2 {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 0.75rem;
+      letter-spacing: -0.02em;
+    }
+    .section-subtitle { color: var(--muted); font-size: 1.05rem; }
+
+    /* Services Grid */
+    .grid-4 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
       gap: 1.5rem;
     }
     .card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.75rem;
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+      border-radius: 14px;
+      padding: 2rem;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 24px rgba(15, 23, 42, 0.06);
+    }
+    .service-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 800;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      margin-bottom: 1.15rem;
+    }
+    .card h3 { font-size: 1.18rem; margin-bottom: 0.65rem; color: var(--primary); }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+
+    /* Pricing Section */
+    .pricing-wrapper {
+      background: #f1f5f9;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.75rem;
+      align-items: stretch;
+    }
+    .plan-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.25rem 2rem;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      position: relative;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
     }
-    .card h3 { font-size: 1.15rem; margin-bottom: 0.6rem; color: var(--primary); }
-    .card p { color: var(--muted); font-size: 0.95rem; }
-    .price-tag {
-      margin-top: 1.25rem;
-      padding-top: 1rem;
-      border-top: 1px solid var(--border);
-      font-weight: 700;
-      font-size: 1.1rem;
-      color: var(--primary);
+    .plan-card.popular {
+      border: 2px solid var(--accent);
+      box-shadow: 0 16px 32px rgba(37, 99, 235, 0.12);
     }
-    .price-tag span {
-      display: block;
-      font-size: 0.88rem;
-      font-weight: 600;
-      color: var(--accent);
-      margin-bottom: 0.15rem;
-    }
-    .featured-bundle {
-      background: var(--green-bg);
-      border: 2px solid var(--green-border);
-      border-radius: 14px;
-      padding: 2rem;
-      margin-bottom: 2.5rem;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1.5rem;
-    }
-    .featured-bundle-info { max-width: 620px; }
-    .bundle-label {
-      display: inline-block;
-      background: var(--green);
+    .popular-badge {
+      position: absolute;
+      top: -13px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--accent);
       color: #ffffff;
-      font-size: 0.78rem;
+      font-size: 0.75rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
-      padding: 0.25rem 0.7rem;
+      letter-spacing: 0.06em;
+      padding: 0.25rem 0.9rem;
       border-radius: 999px;
-      margin-bottom: 0.6rem;
+      white-space: nowrap;
     }
-    .featured-bundle h3 {
-      font-size: 1.35rem;
+    .plan-name {
+      font-size: 1.25rem;
+      font-weight: 800;
       color: var(--primary);
       margin-bottom: 0.35rem;
     }
-    .featured-bundle p {
-      color: var(--text);
-      font-size: 0.95rem;
-    }
-    .featured-bundle-price {
-      text-align: right;
-    }
-    .featured-bundle-price .amount {
-      font-size: 1.65rem;
-      font-weight: 800;
-      color: var(--green);
-      line-height: 1.2;
-    }
-    .featured-bundle-price .note {
-      font-size: 0.85rem;
+    .plan-desc {
+      font-size: 0.92rem;
       color: var(--muted);
-      margin-top: 0.25rem;
+      margin-bottom: 1.5rem;
+      min-height: 2.8rem;
     }
-    .terms-note {
+    .plan-price {
+      padding-bottom: 1.5rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .plan-price .amount {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: -0.02em;
+    }
+    .plan-price .period {
+      font-size: 0.9rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .plan-price .setup {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin-top: 0.3rem;
+    }
+    .plan-features {
+      list-style: none;
+      margin-bottom: 2rem;
+      flex-grow: 1;
+    }
+    .plan-features li {
+      position: relative;
+      padding-left: 1.6rem;
+      margin-bottom: 0.8rem;
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+    .plan-features li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--whatsapp);
+      font-weight: 800;
+    }
+    .plan-btn {
+      display: block;
+      text-align: center;
+      padding: 0.85rem 1.25rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: all 0.2s;
+      border: 1px solid var(--border);
+      color: var(--primary);
+      background: var(--bg);
+    }
+    .plan-btn:hover {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+    .plan-card.popular .plan-btn {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    .plan-card.popular .plan-btn:hover {
+      background: var(--accent-hover);
+    }
+
+    /* Add-on & Terms Bar */
+    .addon-banner {
       margin-top: 2rem;
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1.25rem 1.5rem;
-      font-size: 0.88rem;
-      color: var(--muted);
+      border-radius: 12px;
+      padding: 1.5rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
     }
-    .terms-note strong { color: var(--primary); }
+    .addon-banner h4 { color: var(--primary); font-size: 1.05rem; margin-bottom: 0.2rem; }
+    .addon-banner p { color: var(--muted); font-size: 0.92rem; }
+    .addon-price {
+      font-weight: 800;
+      color: var(--accent);
+      font-size: 1.05rem;
+      background: var(--accent-soft);
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+    }
+    .pricing-footnote {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 1.5rem;
+      max-width: 820px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* About Box */
     .about-box {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 2rem;
+      border-radius: 14px;
+      padding: 2.25rem;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
     }
-    .about-box p { margin-bottom: 1rem; }
+    .about-box p { margin-bottom: 1rem; font-size: 1.02rem; }
     .reg-pill {
       display: inline-block;
       margin-top: 0.5rem;
-      padding: 0.4rem 0.8rem;
-      background: #eff6ff;
-      color: #1e40af;
-      border-radius: 6px;
-      font-size: 0.9rem;
-      font-weight: 600;
-    }
-    .contact-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 1.5rem;
-    }
-    .policy-box {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 2rem;
-      font-size: 0.92rem;
-      color: var(--muted);
-    }
-    .policy-box h3 { color: var(--primary); margin: 1.25rem 0 0.4rem; font-size: 1.05rem; }
-    .policy-box h3:first-child { margin-top: 0; }
-    footer {
-      background: var(--primary);
-      color: #94a3b8;
-      padding: 2.5rem 1.5rem;
-      text-align: center;
-      font-size: 0.9rem;
-    }
-    footer strong { color: #ffffff; }
-    @media (max-width: 640px) {
-      .featured-bundle-price { text-align: left; }
-    }
-  </style>
-</head>
-<body>
-
-  <header>
-    <div class="nav-container">
-      <a href="#" class="logo">Elvin<span>Run</span></a>
-      <nav>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#contact">Contact</a>
-        <a href="#privacy">Privacy Policy</a>
-      </nav>
-    </div>
-  </header>
-
-  <div class="hero">
-    <div class="hero-inner">
-      <div class="badge">ATTRACT. AUTOMATE. GROW. • DIGITAL MARKETING &amp; AI SOLUTIONS</div>
-      <h1>ElvinRun — ElvinGasana Quick Growth</h1>
-      <p>We help businesses attract customers, generate qualified enquiries, and improve conversions through paid advertising, AI-powered systems, and multilingual marketing content.</p>
-      <a href="#pricing" class="btn">View Packages &amp; Pricing</a>
-    </div>
-  </div>
-
-  <section id="about">
-    <h2>Who We Are</h2>
-    <p class="section-subtitle">Performance-driven digital advertising and intelligent customer communication built for modern businesses.</p>
-    <div class="about-box">
-      <p><strong>ElvinRun (ElvinGasana Quick Growth)</strong> is a Rwanda-registered digital marketing and AI business automation agency. We help businesses attract customers, generate qualified enquiries, and improve conversions through coordinated Google and Meta advertising, AI-powered enquiry handling, and multilingual marketing content.</p>
-      <p>By pairing targeted ad campaigns with fast, automated follow-ups and practical reporting focused on leads and conversions, we help businesses turn customer interest into measurable growth.</p>
-      <div class="reg-pill">Registered Enterprise: Elvin GANZA GASANA • RDB Reg: 157569685</div>
-    </div>
-  </section>
-
-  <section id="services">
-    <h2>Why Work With ElvinRun?</h2>
-    <p class="section-subtitle">Coordinated acquisition, automated follow-up, and clear conversion reporting.</p>
-    <div class="grid">
-      <div class="card">
-        <div>
-          <h3>Coordinated Paid Ads</h3>
-          <p>Google and Meta advertising coordinated around your specific business goals to attract high-intent customers.</p>
-        </div>
-      </div>
-      <div class="card">
-        <div>
-          <h3>AI Enquiry &amp; Follow-Up</h3>
-          <p>AI-powered WhatsApp enquiry handling, lead qualification, and structured customer follow-up sequences.</p>
-        </div>
-      </div>
-      <div class="card">
-        <div>
-          <h3>Multilingual Capabilities</h3>
-          <p>Localized advertising copy and campaign content adapted for different language audiences.</p>
-        </div>
-      </div>
-      <div class="card">
-        <div>
-          <h3>Practical Conversion Reporting</h3>
-          <p>Clear reporting focused on campaign performance, enquiries, and conversions with actionable recommendations.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="pricing">
-    <h2>Services &amp; Packages</h2>
-    <p class="section-subtitle">Transparent service packages tailored to your marketing and automation needs.</p>
-
-    <div class="featured-bundle">
-      <div class="featured-bundle-info">
-        <div class="bundle-label">Combined Solution</div>
-        <h3>Google Ads + Meta Ads + AI Inquiry Management</h3>
