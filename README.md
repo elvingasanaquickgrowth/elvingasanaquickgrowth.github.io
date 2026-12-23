@@ -9,13 +9,11 @@
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://elvingasanaquickgrowth.github.io/" />
 
-  <!-- Open Graph / Social Sharing Tags -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="ElvinRun | Digital Marketing &amp; AI Automation Agency" />
   <meta property="og:description" content="Attract qualified leads, run high-converting Meta &amp; Google Ads, and automate customer conversations across WhatsApp and digital channels." />
   <meta property="og:url" content="https://elvingasanaquickgrowth.github.io/" />
 
-  <!-- LocalBusiness Structured Data (SEO) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -32,7 +30,7 @@
       "addressCountry": "RW"
     },
     "openingHours": "Mo-Sa 08:00-18:00",
-    "priceRange": "RWF 25,000 - RWF 220,000"
+    "priceRange": "RWF 25,000 - RWF 195,000"
   }
   </script>
 
@@ -144,8 +142,6 @@
     }
     .card h3 { font-size: 1.15rem; margin-bottom: 0.6rem; color: var(--primary); }
     .card p { color: var(--muted); font-size: 0.95rem; }
-
-    /* Pricing & Packages */
     .pricing-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -283,7 +279,6 @@
       font-size: 0.85rem;
       color: var(--muted);
     }
-
     .about-box {
       background: var(--card);
       border: 1px solid var(--border);
@@ -344,3 +339,4 @@
   <div class="hero">
     <div class="hero-inner">
       <div class="badge">Digital Marketing &amp; AI Automation Agency</div>
+      <h1>ElvinRun — ElvinGasana Quick Growth</h1>
